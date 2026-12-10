@@ -332,7 +332,6 @@ technology.
       <img alt="LinkedIn — Priyank Savale" src="assets/icons/btn-linkedin-dark.svg" height="42">
     </picture>
   </a>
-  &nbsp;
   <a href="https://github.com/priyanksavale05">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/icons/btn-github-dark.svg">
@@ -340,7 +339,6 @@ technology.
       <img alt="GitHub — priyanksavale05" src="assets/icons/btn-github-dark.svg" height="42">
     </picture>
   </a>
-  &nbsp;
   <a href="mailto:priyanksavale18@gmail.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/icons/btn-email-dark.svg">
