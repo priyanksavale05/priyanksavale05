@@ -369,7 +369,7 @@ function renderLanguagesCard(t, stats, updatedAt) {
 
   const rows = items
     .map((lang, idx) => {
-      const y = 96 + idx * 20;
+      const y = 90 + idx * 18;
       const color = LANG_COLORS[lang.name] || t.textMuted;
       const pctStr = lang.percent >= 0.1 ? `${lang.percent.toFixed(1)}%` : `<0.1%`;
       const trackW = 190;
@@ -563,8 +563,8 @@ function renderActivityGraph(t, streaks, totalContributions, updatedAt) {
   `;
 
   const body = `
-  <rect width="1200" height="214" rx="14" fill="url(#ag-bg)" stroke="${t.border}" stroke-width="1.4"/>
-  <rect width="1200" height="214" rx="14" fill="url(#ag-grid)"/>
+  <rect width="1200" height="226" rx="14" fill="url(#ag-bg)" stroke="${t.border}" stroke-width="1.4"/>
+  <rect width="1200" height="226" rx="14" fill="url(#ag-grid)"/>
   <text x="28" y="34" fill="${t.accentSuccess}" font-family="${FONT_MONO}" font-size="12" font-weight="700" letter-spacing="1.2">WEEKLY CONTRIBUTION ACTIVITY GRAPH</text>
   <text x="1172" y="34" text-anchor="end" fill="${t.textSecondary}" font-family="${FONT_MONO}" font-size="11">PEAK WEEK: ${maxWeek} | TOTAL: ${totalContributions}</text>
   <line x1="28" y1="44" x2="1172" y2="44" stroke="${t.border}" stroke-width="1"/>
@@ -581,12 +581,12 @@ function renderActivityGraph(t, streaks, totalContributions, updatedAt) {
   <path d="${lineD}" fill="none" stroke="${t.accentPrimary}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
   ${activeDots}
   ${monthLabels.join('\n  ')}
-  <text x="28" y="204" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="9.5">WEEKLY AGGREGATION OF REAL GITHUB CONTRIBUTION DATA // SYNCED ${escapeXml(updatedAt)}</text>
+  <text x="28" y="214" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="9.5">WEEKLY AGGREGATION OF REAL GITHUB CONTRIBUTION DATA // SYNCED ${escapeXml(updatedAt)}</text>
   `;
 
   return svgDocument({
     width: 1200,
-    height: 214,
+    height: 226,
     title: 'Weekly GitHub Contribution Activity Graph',
     desc: `Weekly GitHub contribution activity chart for ${USERNAME}`,
     defs,
