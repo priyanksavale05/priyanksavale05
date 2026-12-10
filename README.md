@@ -243,7 +243,7 @@ technology.
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/projects/zero-ui-dark.svg">
           <source media="(prefers-color-scheme: light)" srcset="assets/projects/zero-ui-light.svg">
-          <img alt="Zero UI — Emergency Assistance and Fall Detection System" src="assets/projects/zero-ui-dark.svg" width="460">
+          <img alt="Zero UI — Emergency Assistance and Fall Detection System" src="assets/projects/zero-ui-dark.svg" width="49%">
         </picture>
         <p><strong>Category:</strong> Emergency Detection, Mobile Engineering &amp; Backend Integration · <strong>Status:</strong> <code>Zero UI Challenge Finalist · Private / Unpublished</code></p>
         <p>Hands-free emergency assistance and fall detection system leveraging Android hardware sensor telemetry and a FastAPI/SQLite backend service for incident dispatch workflows.</p>
