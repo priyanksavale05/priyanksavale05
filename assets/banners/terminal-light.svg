@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="238" viewBox="0 0 1200 238" role="img" aria-label="priyank@portfolio:~$ whoami">
+  <title>priyank@portfolio:~$ whoami</title>
+  <desc>Terminal-style professional summary for Priyank Savale.</desc>
+  <defs>
+
+    <linearGradient id="term-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+        <pattern id="term-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#0284C7" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  
+  </defs>
+
+  <rect width="1200" height="238" rx="14" fill="url(#term-bg)" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect width="1200" height="238" rx="14" fill="url(#term-grid)"/>
+  <!-- Window chrome -->
+  <path d="M 1 14 Q 1 1 14 1 L 1186 1 Q 1199 1 1199 14 L 1199 38 L 1 38 Z" fill="#FFFFFF"/>
+  <line x1="1" y1="38" x2="1199" y2="38" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="24" cy="19.5" r="5.5" fill="#FB7185" opacity="0.85"/>
+  <circle cx="44" cy="19.5" r="5.5" fill="#F59E0B" opacity="0.85"/>
+  <circle cx="64" cy="19.5" r="5.5" fill="#48DFC4" opacity="0.85"/>
+  <text x="600" y="24" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">zsh — priyank@portfolio:~ — profile-telemetry</text>
+  <text x="1176" y="24" text-anchor="end" fill="#0D9488" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">TLS 1.3 // VERIFIED</text>
+
+  <!-- Prompt line -->
+  <text x="34" y="74" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600">
+    <tspan fill="#0D9488">priyank@portfolio</tspan><tspan fill="#64748B">:</tspan><tspan fill="#5B5FEF">~</tspan><tspan fill="#64748B">$ </tspan><tspan fill="#0284C7">whoami</tspan>
+  </text>
+  <rect x="278" y="60" width="9" height="17" rx="1.5" fill="#0284C7">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Body text -->
+  <text x="34" y="106" fill="#0F172A" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="500">
+    Final-year Information Technology student building secure and intelligent software systems,
+  </text>
+  <text x="34" y="130" fill="#0F172A" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="500">
+    exploring the intersection of software engineering, cybersecurity and artificial intelligence.
+  </text>
+
+  <text x="34" y="164" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
+    <tspan fill="#5B5FEF" font-weight="600">Current mission:</tspan>
+    <tspan fill="#475569"> Engineering secure, scalable and impactful technology.</tspan>
+  </text>
+
+  <!-- Bottom telemetry bar -->
+  <rect x="34" y="184" width="1132" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="52" y="206" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#475569">
+    <tspan fill="#0284C7" font-weight="600">EDUCATION:</tspan> B.Tech IT @ MGM University
+  </text>
+  <text x="415" y="206" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#475569">
+    <tspan fill="#0284C7" font-weight="600">GRADUATION:</tspan> 2027 (Final Year)
+  </text>
+  <text x="705" y="206" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#475569">
+    <tspan fill="#0284C7" font-weight="600">CGPA:</tspan> 8.35 / 10
+  </text>
+  <text x="1146" y="206" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0D9488" font-weight="600">
+    ● OPEN TO OPPORTUNITIES
+  </text>
+  
+</svg>

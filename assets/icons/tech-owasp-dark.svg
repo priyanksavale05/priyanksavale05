@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="28" viewBox="0 0 138 28" role="img" aria-label="OWASP Top 10">
+  <title>OWASP Top 10</title>
+  <desc>OWASP Top 10 skill badge</desc>
+
+  <rect x="0.5" y="0.5" width="137" height="27" rx="7" fill="#101C2B" stroke="#1E324B" stroke-width="1"/>
+  <rect x="11" y="13" width="10" height="7.5" rx="1.5" fill="none" stroke="#FB7185" stroke-width="1.6"/><path d="M 13 13 V 10.5 A 3 3 0 0 1 19 10.5 V 13" fill="none" stroke="#FB7185" stroke-width="1.6"/>
+  <text x="30" y="18" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">OWASP Top 10</text>
+  
+</svg>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="CodeVault — Flagship Hardware-Backed Software Licensing Research">
+  <title>CodeVault — Flagship Hardware-Backed Software Licensing Research</title>
+  <desc>Architecture visualization for CodeVault featuring TPM key protection and cross-platform licensing research.</desc>
+  <defs>
+
+    <linearGradient id="cv-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1624"/>
+      <stop offset="100%" stop-color="#101C2B"/>
+    </linearGradient>
+    <linearGradient id="cv-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#35E1FF"/>
+      <stop offset="100%" stop-color="#8D91FF"/>
+    </linearGradient>
+        <pattern id="cv-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#35E1FF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  
+  </defs>
+
+  <rect width="1200" height="260" rx="14" fill="url(#cv-bg)" stroke="#2B4C73" stroke-width="1.5"/>
+  <rect width="1200" height="260" rx="14" fill="url(#cv-grid)"/>
+  <rect x="0" y="0" width="6" height="260" rx="3" fill="url(#cv-accent)"/>
+
+  <!-- Left panel -->
+  <rect x="34" y="26" width="315" height="24" rx="12" fill="#080D16" stroke="#35E1FF" stroke-opacity="0.55" stroke-width="1"/>
+  <circle cx="48" cy="38" r="3.5" fill="#35E1FF">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="60" y="42" fill="#35E1FF" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2">FLAGSHIP RESEARCH // ACTIVE DEV</text>
+
+  <text x="34" y="88" fill="#E2E8F0" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="32" font-weight="800" letter-spacing="0.5">CodeVault</text>
+  <text x="34" y="114" fill="#8D91FF" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="600">Hardware-Backed Software Licensing &amp; Anti-Piracy Research System</text>
+
+  <text x="34" y="146" fill="#9BAEC4" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14">
+    Investigating hardware-bound cryptographic licensing primitives, TPM-backed key protection,
+  </text>
+  <text x="34" y="166" fill="#9BAEC4" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14">
+    and cross-platform Windows &amp; Android interoperability in Rust.
+  </text>
+
+  <!-- Tech pills -->
+  <g font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="34" y="190" width="68" height="26" rx="6" fill="#080D16" stroke="#1E324B"/><text x="68" y="207" text-anchor="middle" fill="#35E1FF">Rust</text>
+    <rect x="110" y="190" width="176" height="26" rx="6" fill="#080D16" stroke="#1E324B"/><text x="198" y="207" text-anchor="middle" fill="#E2E8F0">Cryptographic Protocols</text>
+    <rect x="294" y="190" width="174" height="26" rx="6" fill="#080D16" stroke="#1E324B"/><text x="381" y="207" text-anchor="middle" fill="#48DFC4">TPM Key Protection</text>
+    <rect x="476" y="190" width="142" height="26" rx="6" fill="#080D16" stroke="#1E324B"/><text x="547" y="207" text-anchor="middle" fill="#E2E8F0">Windows / Android</text>
+  </g>
+  <text x="34" y="239" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">STATUS: Private Research Prototype — No public release or production DRM claim</text>
+
+  <!-- Right hardware enclave diagram -->
+  <rect x="742" y="24" width="424" height="212" rx="12" fill="#080D16" stroke="#1E324B" stroke-width="1.2"/>
+  <text x="760" y="46" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">ENCLAVE TOPOLOGY // RESEARCH MODEL</text>
+
+  <!-- Bus traces -->
+  <g fill="none" stroke-width="1.6">
+    <path d="M 852 132 L 908 132" stroke="#35E1FF" stroke-opacity="0.5"/>
+    <path d="M 1004 132 L 1060 95" stroke="#48DFC4" stroke-opacity="0.5"/>
+    <path d="M 1004 132 L 1060 169" stroke="#8D91FF" stroke-opacity="0.5"/>
+    <path d="M 852 132 L 908 132" stroke="#35E1FF" stroke-dasharray="10 46">
+      <animate attributeName="stroke-dashoffset" values="56;0" dur="2.4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 1004 132 L 1060 95" stroke="#48DFC4" stroke-dasharray="10 60">
+      <animate attributeName="stroke-dashoffset" values="70;0" dur="2.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 1004 132 L 1060 169" stroke="#8D91FF" stroke-dasharray="10 60">
+      <animate attributeName="stroke-dashoffset" values="70;0" dur="3.1s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- License Token Node -->
+  <rect x="766" y="102" width="86" height="60" rx="8" fill="#101C2B" stroke="#2B4C73"/>
+  <text x="809" y="128" text-anchor="middle" fill="#35E1FF" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">LICENSE</text>
+  <text x="809" y="145" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">PROTOCOL</text>
+
+  <!-- Central TPM Enclave Chip -->
+  <g transform="translate(908, 84)">
+    <rect width="96" height="96" rx="12" fill="#152438" stroke="#35E1FF" stroke-width="1.6"/>
+    <!-- Pins -->
+    <g stroke="#35E1FF" stroke-opacity="0.5" stroke-width="2">
+      <line x1="24" y1="-7" x2="24" y2="0"/><line x1="48" y1="-7" x2="48" y2="0"/><line x1="72" y1="-7" x2="72" y2="0"/>
+      <line x1="24" y1="96" x2="24" y2="103"/><line x1="48" y1="96" x2="48" y2="103"/><line x1="72" y1="96" x2="72" y2="103"/>
+    </g>
+    <!-- Shield/Lock icon -->
+    <path d="M 48 22 L 66 30 L 66 47 C 66 59 58 68 48 73 C 38 68 30 59 30 47 L 30 30 Z" fill="none" stroke="#48DFC4" stroke-width="2"/>
+    <rect x="42" y="44" width="12" height="10" rx="2" fill="#35E1FF"/>
+    <path d="M 44 44 L 44 40 A 4 4 0 0 1 52 40 L 52 44" fill="none" stroke="#35E1FF" stroke-width="2"/>
+    <text x="48" y="86" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">TPM SEAL</text>
+  </g>
+
+  <!-- Target OS Nodes -->
+  <rect x="1060" y="68" width="88" height="52" rx="8" fill="#101C2B" stroke="#48DFC4" stroke-opacity="0.6"/>
+  <text x="1104" y="91" text-anchor="middle" fill="#48DFC4" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">WINDOWS</text>
+  <text x="1104" y="107" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">RUST CLIENT</text>
+
+  <rect x="1060" y="142" width="88" height="52" rx="8" fill="#101C2B" stroke="#8D91FF" stroke-opacity="0.6"/>
+  <text x="1104" y="165" text-anchor="middle" fill="#8D91FF" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">ANDROID</text>
+  <text x="1104" y="181" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">INTEROP</text>
+  
+</svg>

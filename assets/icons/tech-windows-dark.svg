@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="101" height="28" viewBox="0 0 101 28" role="img" aria-label="Windows">
+  <title>Windows</title>
+  <desc>Windows skill badge</desc>
+
+  <rect x="0.5" y="0.5" width="100" height="27" rx="7" fill="#101C2B" stroke="#1E324B" stroke-width="1"/>
+  <rect x="10" y="8.5" width="5" height="4.5" fill="none" stroke="#35E1FF" stroke-width="1.4"/><rect x="17" y="8.5" width="5" height="4.5" fill="none" stroke="#35E1FF" stroke-width="1.4"/><rect x="10" y="15" width="5" height="4.5" fill="none" stroke="#35E1FF" stroke-width="1.4"/><rect x="17" y="15" width="5" height="4.5" fill="none" stroke="#35E1FF" stroke-width="1.4"/>
+  <text x="30" y="18" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Windows</text>
+  
+</svg>

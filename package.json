@@ -1,0 +1,16 @@
+{
+  "name": "priyanksavale05-github-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GitHub profile portfolio and automated SVG telemetry pipeline for Priyank Savale (@priyanksavale05).",
+  "type": "module",
+  "scripts": {
+    "generate:static": "node scripts/generate-static-assets.mjs",
+    "generate:github": "node scripts/generate-github-assets.mjs",
+    "generate:all": "node scripts/generate-static-assets.mjs && node scripts/generate-github-assets.mjs",
+    "validate": "node scripts/validate-assets.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

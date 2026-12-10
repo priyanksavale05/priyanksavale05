@@ -1,0 +1,51 @@
+name: Update Profile Telemetry
+
+on:
+  schedule:
+    # Run once daily at 03:17 UTC (off-peak to avoid GitHub cron spikes)
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: update-profile-telemetry
+  cancel-in-progress: true
+
+jobs:
+  update-telemetry:
+    name: Regenerate GitHub Telemetry SVGs
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
+
+      - name: Generate live GitHub telemetry SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: priyanksavale05
+        run: node scripts/generate-github-assets.mjs
+
+      - name: Validate SVGs, README assets, and workflow security
+        run: node scripts/validate-assets.mjs
+
+      - name: Commit and push updated telemetry assets
+        run: |
+          if [ -n "$(git status --porcelain assets/generated)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/generated/
+            git commit -m "chore(telemetry): update daily GitHub stats and snake SVGs"
+            git push
+          else
+            echo "No telemetry changes detected."
+          fi

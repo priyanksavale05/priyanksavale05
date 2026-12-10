@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="167" height="28" viewBox="0 0 167 28" role="img" aria-label="Object Detection">
+  <title>Object Detection</title>
+  <desc>Object Detection skill badge</desc>
+
+  <rect x="0.5" y="0.5" width="166" height="27" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <path d="M 10 11 V 8 H 13 M 19 8 H 22 V 11 M 10 17 V 20 H 13 M 19 20 H 22 V 17" fill="none" stroke="#5B5FEF" stroke-width="1.6"/><circle cx="16" cy="14" r="2" fill="#5B5FEF"/>
+  <text x="30" y="18" fill="#0F172A" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Object Detection</text>
+  
+</svg>
