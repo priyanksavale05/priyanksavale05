@@ -174,7 +174,7 @@ function renderTerminalBanner(t) {
   <text x="34" y="74" font-family="${FONT_MONO}" font-size="15" font-weight="600">
     <tspan fill="${t.accentSuccess}">priyank@portfolio</tspan><tspan fill="${t.textMuted}">:</tspan><tspan fill="${t.accentSecondary}">~</tspan><tspan fill="${t.textMuted}">$ </tspan><tspan fill="${t.accentPrimary}">whoami</tspan>
   </text>
-  <rect x="278" y="60" width="9" height="17" rx="1.5" fill="${t.accentPrimary}">
+  <rect x="270" y="60" width="9" height="17" rx="1.5" fill="${t.accentPrimary}">
     <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 
@@ -356,13 +356,13 @@ function renderAccidentDetectionCard(t) {
   <text x="34" y="109" fill="${t.accentPrimary}" font-family="${FONT_SANS}" font-size="14.5" font-weight="600">Intelligent Road Safety, Multi-Object Tracking &amp; Geolocation Monitoring</text>
 
   <text x="34" y="138" fill="${t.textSecondary}" font-family="${FONT_SANS}" font-size="13.5">
-    Implemented: YOLOv8 detection, ByteTrack association tracking, ResNet-18 + LSTM &amp; Fusion MLP
+    Upstream core (Ved Dhanokar &amp; contributors): YOLOv8, ByteTrack, LSTM/MLP, Leaflet &amp; React WS.
   </text>
   <text x="34" y="157" fill="${t.textSecondary}" font-family="${FONT_SANS}" font-size="13.5">
-    collision analysis, WebSocket React dashboard, and Leaflet geolocation beacon mapping.
+    Maintained fork (priyanksavale05): documentation curation &amp; attribution preservation.
   </text>
   <text x="34" y="182" fill="${t.accentSecondary}" font-family="${FONT_MONO}" font-size="12">
-    Research Objectives: MDP risk modeling &amp; predictive accident risk assessment
+    Research Objectives: MDP modeling &amp; predictive accident risk assessment
   </text>
 
   <!-- Pipeline flow pills -->

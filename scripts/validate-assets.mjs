@@ -137,9 +137,27 @@ function validateWorkflow() {
   ok(`Verified workflow security (${count} actions SHA-pinned, least-privilege permissions, timeout configured).`);
 }
 
+function validateTelemetryAccuracy() {
+  for (const mode of ['dark', 'light']) {
+    const statsSvg = fs.readFileSync(path.join(ROOT, 'assets', 'generated', `github-stats-${mode}.svg`), 'utf8');
+    if (/\d+\s+commits/i.test(statsSvg)) {
+      fail(`github-stats-${mode}.svg mislabels contributions as commits.`);
+    }
+  }
+  const statePath = path.join(ROOT, 'assets', 'generated', 'telemetry-state.json');
+  if (fs.existsSync(statePath)) {
+    const state = JSON.parse(fs.readFileSync(statePath, 'utf8'));
+    if (!state.digest || !/^[0-9a-f]{64}$/.test(state.digest)) {
+      fail('assets/generated/telemetry-state.json missing valid SHA-256 digest.');
+    }
+  }
+  ok('Verified telemetry labels and state metadata.');
+}
+
 validateSvgs();
 validateReadmeReferences();
 validateWorkflow();
+validateTelemetryAccuracy();
 
 if (failures > 0) {
   console.error(`\nValidation failed with ${failures} error(s).`);

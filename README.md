@@ -22,10 +22,12 @@
 
 ```text
 priyank@portfolio:~$ whoami
-Final-year Information Technology student building secure and intelligent software systems,
-exploring the intersection of software engineering, cybersecurity and artificial intelligence.
+Final-year Information Technology student building secure and
+intelligent software systems, exploring the intersection of
+software engineering, cybersecurity and artificial intelligence.
 
-Current mission: Engineering secure, scalable and impactful technology.
+Current mission: Engineering secure, scalable and impactful
+technology.
 ```
 
 | Attribute | Details |
@@ -169,10 +171,11 @@ Current mission: Engineering secure, scalable and impactful technology.
 | Field | Details |
 | :--- | :--- |
 | **Category** | Artificial Intelligence · Intelligent Transportation Systems · Computer Vision · Public Safety |
-| **Repository** | [`priyanksavale05/accident_detection_System`](https://github.com/priyanksavale05/accident_detection_System) *(Forked &amp; maintained; original authorship acknowledged in repository)* |
-| **Status** | `Public Repository` · Active Capstone &amp; R&amp;D |
-| **Implemented Pipeline** | `YOLOv8` object detection, `ByteTrack` multi-object association tracking, `ResNet-18 + LSTM` (`AttentiveAccidentLSTM`) and 24-feature `Fusion MLP` (`AccidentFusionMLP`) collision analysis, `Leaflet` geolocation beacon mapping, and a `Node.js / WebSocket + React` monitoring dashboard. |
-| **Research &amp; Proposed Objectives** | Exploring `Markov Decision Process (MDP)` modeling, predictive models for accident risk assessment, and extended geolocation-based incident monitoring. |
+| **Repository** | [`priyanksavale05/accident_detection_System`](https://github.com/priyanksavale05/accident_detection_System) *(Fork of upstream capstone by Ved Dhanokar &amp; contributors; original authorship preserved)* |
+| **Status** | `Public Fork` · Maintained &amp; Studied for Applied AI / ITS R&amp;D |
+| **Upstream Base Pipeline** | `YOLOv8` vehicle/incident detection, `ByteTrack`-based multi-object tracking, `ResNet-18 + LSTM` (`AttentiveAccidentLSTM`) &amp; `Fusion MLP` (`AccidentFusionMLP`) classification with state-based risk escalation, `Leaflet` geolocation mapping, and a `Node.js / WebSocket + React` monitoring dashboard. |
+| **Verified Fork Contributions** | Fork maintenance and project documentation/attribution curation (`8506092`), preserving upstream engineering credits. |
+| **Research Objectives** | Exploring predictive models for accident risk assessment, `Markov Decision Process (MDP)` decision modeling, and geolocation-based incident monitoring extensions. |
 | **Stack** | `Python` · `YOLOv8` · `ByteTrack` · `PyTorch (MLP / LSTM)` · `MDP (Research)` · `OpenCV` · `React` · `Node.js / WebSockets` |
 
 ---
@@ -240,7 +243,7 @@ Current mission: Engineering secure, scalable and impactful technology.
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/projects/zero-ui-dark.svg">
           <source media="(prefers-color-scheme: light)" srcset="assets/projects/zero-ui-light.svg">
-          <img alt="Zero UI — Emergency Assistance and Fall Detection System" src="assets/projects/zero-ui-dark.svg" width="49%">
+          <img alt="Zero UI — Emergency Assistance and Fall Detection System" src="assets/projects/zero-ui-dark.svg" width="460">
         </picture>
         <p><strong>Category:</strong> Emergency Detection, Mobile Engineering &amp; Backend Integration · <strong>Status:</strong> <code>Zero UI Challenge Finalist · Private / Unpublished</code></p>
         <p>Hands-free emergency assistance and fall detection system leveraging Android hardware sensor telemetry and a FastAPI/SQLite backend service for incident dispatch workflows.</p>

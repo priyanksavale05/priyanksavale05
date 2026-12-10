@@ -29,7 +29,7 @@
   <text x="34" y="74" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600">
     <tspan fill="#48DFC4">priyank@portfolio</tspan><tspan fill="#64748B">:</tspan><tspan fill="#8D91FF">~</tspan><tspan fill="#64748B">$ </tspan><tspan fill="#35E1FF">whoami</tspan>
   </text>
-  <rect x="278" y="60" width="9" height="17" rx="1.5" fill="#35E1FF">
+  <rect x="270" y="60" width="9" height="17" rx="1.5" fill="#35E1FF">
     <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 

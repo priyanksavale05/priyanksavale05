@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { THEMES, FONT_SANS, FONT_MONO, escapeXml, svgDocument, gridPatternDef } from './svg-theme.mjs';
 
@@ -221,8 +222,10 @@ async function fetchContributionsFromHtml() {
   };
 }
 
-function computeStreaks(days) {
-  const sorted = [...days].sort((a, b) => a.date.localeCompare(b.date));
+function computeStreaks(days, todayUtc) {
+  const sorted = [...days]
+    .filter((d) => !todayUtc || d.date <= todayUtc)
+    .sort((a, b) => a.date.localeCompare(b.date));
   let longest = 0;
   let running = 0;
   let activeDays = 0;
@@ -240,7 +243,7 @@ function computeStreaks(days) {
     }
   }
 
-  // Current streak: check from latest day backwards (allow latest day to be 0 if today hasn't had a commit yet)
+  // Current streak: evaluate backwards up to todayUtc (allowing today to have 0 if no activity yet today)
   let current = 0;
   if (sorted.length > 0) {
     let idx = sorted.length - 1;
@@ -253,9 +256,9 @@ function computeStreaks(days) {
     }
   }
 
-  // Group into weeks by col
+  // Group all calendar weeks by col for the 53-week activity chart
   const weekMap = new Map();
-  for (const d of sorted) {
+  for (const d of [...days].sort((a, b) => a.date.localeCompare(b.date))) {
     const w = weekMap.get(d.col) || { col: d.col, total: 0, startDate: d.date };
     w.total += d.count;
     if (d.date < w.startDate) w.startDate = d.date;
@@ -304,7 +307,7 @@ function renderStatsCard(t, stats, streaks, updatedAt) {
     {
       x: 298, y: 130, w: 260, h: 62,
       label: 'PEAK DAY / STARS',
-      value: `${streaks.peakDay.count} commits`,
+      value: `${streaks.peakDay.count} contrib.`,
       sub: `${streaks.peakDay.date} · ${stats.totalStars} ★`,
       color: t.accentWarn
     }
@@ -619,6 +622,7 @@ function allOutputsExist() {
 
 async function main() {
   const updatedAt = new Date().toISOString().slice(0, 10);
+  const statePath = path.join(OUT_DIR, 'telemetry-state.json');
   try {
     const [repoStats, gqlContribs] = await Promise.all([
       fetchUserAndRepos(),
@@ -626,11 +630,40 @@ async function main() {
     ]);
 
     const contributions = gqlContribs || (await fetchContributionsFromHtml());
-    const streaks = computeStreaks(contributions.days);
+    const streaks = computeStreaks(contributions.days, updatedAt);
     const fullStats = {
       ...repoStats,
       totalContributions: contributions.totalContributions
     };
+
+    const canonicalPayload = {
+      stats: fullStats,
+      streaks: {
+        longest: streaks.longest,
+        current: streaks.current,
+        activeDays: streaks.activeDays,
+        peakDay: streaks.peakDay
+      },
+      days: contributions.days
+    };
+    const digest = crypto
+      .createHash('sha256')
+      .update(JSON.stringify(canonicalPayload))
+      .digest('hex');
+
+    if (allOutputsExist() && fs.existsSync(statePath)) {
+      try {
+        const prev = JSON.parse(fs.readFileSync(statePath, 'utf8'));
+        if (prev.digest === digest) {
+          console.log(
+            `No meaningful telemetry changes detected (digest ${digest.slice(0, 12)}); preserving existing SVGs.`
+          );
+          return;
+        }
+      } catch {
+        // Ignore corrupt state file and regenerate cleanly
+      }
+    }
 
     for (const themeName of ['dark', 'light']) {
       const t = THEMES[themeName];
@@ -639,6 +672,11 @@ async function main() {
       writeSvg(`contribution-snake-${themeName}.svg`, renderContributionSnake(t, contributions, updatedAt));
       writeSvg(`activity-graph-${themeName}.svg`, renderActivityGraph(t, streaks, contributions.totalContributions, updatedAt));
     }
+    fs.writeFileSync(
+      statePath,
+      JSON.stringify({ digest, updatedAt, totalContributions: contributions.totalContributions, publicRepos: repoStats.publicRepos }, null, 2) + '\n',
+      'utf8'
+    );
 
     console.log(
       `Generated GitHub telemetry SVGs for @${USERNAME}: ${contributions.totalContributions} contributions, ${repoStats.publicRepos} repos, ${streaks.activeDays} active days.`
@@ -647,7 +685,7 @@ async function main() {
     console.warn(`GitHub telemetry fetch failed: ${err.message}`);
     if (allOutputsExist()) {
       console.warn('Preserving previously generated valid SVGs as graceful fallback.');
-      process.exit(0);
+      return;
     }
     console.warn('No cached SVGs found; generating honest fallback SVG placeholders.');
     for (const themeName of ['dark', 'light']) {
