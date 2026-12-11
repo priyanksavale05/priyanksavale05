@@ -23,22 +23,22 @@
     <rect x="22" y="58" width="260" height="62" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
     <rect x="22" y="68" width="3" height="42" rx="1.5" fill="#0284C7"/>
     <text x="36" y="78" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">CONTRIBUTIONS (12M)</text>
-    <text x="36" y="100" fill="#0F172A" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="800">13</text>
-    <text x="270" y="100" text-anchor="end" fill="#0284C7" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">5 active days</text>
+    <text x="36" y="100" fill="#0F172A" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="800">15</text>
+    <text x="270" y="100" text-anchor="end" fill="#0284C7" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">7 active days</text>
   
 
     <rect x="298" y="58" width="260" height="62" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
     <rect x="298" y="68" width="3" height="42" rx="1.5" fill="#0D9488"/>
     <text x="312" y="78" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">CONTRIBUTION STREAK</text>
-    <text x="312" y="100" fill="#0F172A" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="800">2d best</text>
-    <text x="546" y="100" text-anchor="end" fill="#0D9488" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Current: 1d</text>
+    <text x="312" y="100" fill="#0F172A" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="800">3d best</text>
+    <text x="546" y="100" text-anchor="end" fill="#0D9488" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Current: 3d</text>
   
 
     <rect x="22" y="130" width="260" height="62" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
     <rect x="22" y="140" width="3" height="42" rx="1.5" fill="#5B5FEF"/>
     <text x="36" y="150" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">PUBLIC REPOSITORIES</text>
-    <text x="36" y="172" fill="#0F172A" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="800">8</text>
-    <text x="270" y="172" text-anchor="end" fill="#5B5FEF" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">6 source · 2 fork</text>
+    <text x="36" y="172" fill="#0F172A" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="800">10</text>
+    <text x="270" y="172" text-anchor="end" fill="#5B5FEF" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">7 source · 3 fork</text>
   
 
     <rect x="298" y="130" width="260" height="62" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
@@ -47,6 +47,6 @@
     <text x="312" y="172" fill="#0F172A" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="800">5 contrib.</text>
     <text x="546" y="172" text-anchor="end" fill="#D97706" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">2026-04-20 · 0 ★</text>
   
-  <text x="24" y="209" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">SOURCE: GITHUB REST &amp; CONTRIBUTIONS // SYNCED 2026-12-10</text>
+  <text x="24" y="209" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">SOURCE: GITHUB REST &amp; CONTRIBUTIONS // SYNCED 2026-12-11</text>
   
 </svg>
